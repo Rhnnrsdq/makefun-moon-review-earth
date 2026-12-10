@@ -7,7 +7,7 @@ import sys
 
 LINE = (
     "Four billion years pulling your tides. One species finally visited, "
-    "left a flag, golf balls and bootprints, then never called. Two stars."
+    "left a flag, golf balls and bootprints, then ghosted me. Two stars."
 )
 
 
